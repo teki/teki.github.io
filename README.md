@@ -22,3 +22,7 @@ Then open <http://localhost:4000>.
 ## License
 
 Content is licensed under CC BY 4.0 (see `LICENSE`).
+
+## Publishing
+
+Every push to `master` is built with Jekyll 4 and deployed to GitHub Pages by `.github/workflows/pages.yml`. Pull requests run the same build as a check, without deploying.

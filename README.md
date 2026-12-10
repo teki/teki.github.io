@@ -1,23 +1,24 @@
-teki.github.io
-==============
+# teki.one
 
-site cheat sheet:
+Personal site about vintage computers, retro gaming and DIY electronics, served at <https://teki.one>.
 
-# jekyll
+## Structure
 
-* http://code.tutsplus.com/articles/building-static-sites-with-jekyll--net-22211
-* https://github.com/shopify/liquid/wiki/liquid-for-designers
+- Pages are Markdown files in the repo root (`vintage_computers.md`, `retro_gaming.md`, `diy.md`, one page per machine).
+- Blog posts live in `_posts/` as `YYYY-MM-DD-title.md`.
+- Site settings and the header menu are in `_config.yml`.
 
+## Preview locally
 
-# purecss
+Needs Ruby 3.x and Bundler.
 
-* http://purecss.io/
+```sh
+bundle install
+bundle exec jekyll serve
+```
 
-# colors
+Then open <http://localhost:4000>.
 
-* https://color.adobe.com/Neutral-Blue-color-theme-22361/
+## License
 
-#markdown
-
-* http://daringfireball.net/projects/markdown/basics
-* http://kramdown.gettalong.org/documentation.html
+Content is licensed under CC BY 4.0 (see `LICENSE`).

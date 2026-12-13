@@ -1,0 +1,70 @@
+# Pages CMS configuration: https://pagescms.org/docs/configuration/
+# Page bodies use a Markdown source editor so the text is saved exactly as typed.
+
+settings:
+  content:
+    merge: true # keep front matter keys that are not listed as fields
+
+media:
+  input: assets/images
+  output: /assets/images
+
+content:
+  - name: home
+    label: Home
+    type: file
+    path: index.md
+    fields: &page_fields
+      - name: title
+        type: string
+      - name: body
+        label: Content
+        type: code
+        options:
+          format: markdown
+
+  - name: retro_computing
+    label: Retro computing
+    type: file
+    path: vintage_computers.md
+    fields: *page_fields
+
+  - name: retro_gaming
+    label: Retro gaming
+    type: file
+    path: retro_gaming.md
+    fields: *page_fields
+
+  - name: diy
+    label: DIY projects
+    type: file
+    path: diy.md
+    fields: *page_fields
+
+  - name: posts
+    label: Posts
+    type: collection
+    path: _posts
+    filename: "{year}-{month}-{day}-{primary}.md"
+    view:
+      fields: [title, date]
+      default: { sort: date, order: desc }
+    fields:
+      - name: layout
+        type: string
+        default: post
+        hidden: true
+      - name: title
+        type: string
+        required: true
+      - name: date
+        type: date
+        options:
+          format: yyyy-MM-dd
+      - name: categories
+        type: string
+      - name: body
+        label: Content
+        type: code
+        options:
+          format: markdown

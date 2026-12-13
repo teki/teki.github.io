@@ -31,6 +31,6 @@ Every push to `master` is built with Jekyll 4 and deployed to GitHub Pages by `.
 
 The site uses its own layouts (`_layouts/`) and one stylesheet (`assets/css/site.css`), no theme. Add `wide: true` to a page's front matter for a wider content column, and wrap images in `<div class="gallery">` for a photo grid.
 
-## Editing in the browser
+## Editing
 
-[Pages CMS](https://app.pagescms.org) is set up in `.pages.yml`: sign in with GitHub, pick this repo, and edit the Home, Retro computing, Retro gaming and DIY pages or the posts. Uploaded images go to `assets/images/`. Saving commits to the branch you have open, so edit on `master` to publish, or on a pull request's branch to review changes first.
+Edit the Markdown files in VS Code (locally, or in the browser by pressing `.` on the GitHub repo page). Pages and posts get their layout automatically (`defaults` in `_config.yml`), so front matter only needs a `title` (and a `date` for posts). Put images in `assets/images/` and reference them as `/assets/images/name.jpg`.

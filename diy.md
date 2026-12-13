@@ -50,8 +50,8 @@ title: DIY projects
 - [debugger 2](https://github.com/texane/stlink) homebrew: brew install stlink
 - [IDE installation guide](https://web.archive.org/web/2016/http://grafixmafia.net/updated-using-the-stm32f4-discovery-board-with-mac-osx-10-9-mavericks/)
   - install [eclipse c/c++](https://www.eclipse.org/downloads/)
-  - install all gnuarm plugins: http://gnuarmeclipse.sourceforge.net/updates
-  - install "GCC Cross Compiler support" and "GDB Hardware Debugging" from: http://download.eclipse.org/tools/cdt/releases/kepler
+  - install all gnuarm plugins: `http://gnuarmeclipse.sourceforge.net/updates` (update site, no longer online)
+  - install "GCC Cross Compiler support" and "GDB Hardware Debugging" from: `http://download.eclipse.org/tools/cdt/releases/kepler` (update site, no longer online)
   - new C project will have an option for "STM32F4XX C/C++ Project", defaults are mostly ok, you have to point to the arm toolchain in the last step!
 - integrate a debugger provider (optional):
   - add new external program (green play icon with red toolbox)

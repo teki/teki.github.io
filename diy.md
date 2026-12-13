@@ -8,7 +8,7 @@ title: DIY projects
 ### Smart floppies (serial communication)
 
 - Atari
-  - Atar 810: 6507 CPU + WD1771 [schematics](https://web.archive.org/web/2016/http://www.dereatari.republika.pl/literat/810fsm.pdf)
+  - Atar 810: 6507 CPU + WD1771 (schematics link gone, no archived copy)
   - Atari 1050: 6507 CPU + WD273 [schematics](https://nuxx.net/gallery/v/computers/atari800xl/atari1050_schematic.png.html?g2_imageViewsIndex=2)
 - Commodore
   - 1541: 6502 CPU + custom hw [schematics](http://www.zimmers.net/anonftp/pub/cbm/schematics/drives/new/1541/1541-II.gif)

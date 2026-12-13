@@ -20,42 +20,71 @@ title: Retro computing
 
 ## My computers
 
-### Atari 2600 (1977) [more](/atari2600.html)
+### Atari 2600 (1977) {#atari-2600}
 
 Specs: MOS 6507 CPU 1.19MHz, 128B RAM, custom VPU (TIA)
 
 * [History](https://atariage.com/2600/)
 * [2600 specs](http://problemkaputt.de/2k6specs.htm)
 * [Games to play](http://videogamecritic.com/2600.htm)
+* [Atari VCS/2600 unreleased/prototype games and hardware](https://web.archive.org/web/2016/http://www.2600connection.com/faq/vcs_nr/vcs_nr.html)
+* [DIY cartridge](https://web.archive.org/web/2016/http://www.thehopelesshobbyist.com/games/atari-2600-32-in-1-game-cartridge)
+* [EEPROM programmer](http://forum.arduino.cc/index.php?topic=163682.0)
+* [Bank switching](https://web.archive.org/web/2016/http://www.classic-games.com/atari2600/bankswitch.html)
+
+Projects:
+
+* composite video out
+* cartridge simulator
 
 State:
 
 * Atari Junior (short rainbow): works fine
 
-### ZX81 (1981) [more](/zx81.html)
+### ZX81 (1981) {#zx81}
 
 Specs: Z80A CPU 3.5MHz, 1kB RAM, custom VPU
 
 * [History](http://www.theregister.co.uk/2011/03/04/sinclair_zx81_anniversary/)
 * [ZX 81/Spectrum specs](http://problemkaputt.de/zxdocs.htm)
+* [Build a ZX81 clone](http://echorod.home.xs4all.nl/zx/zx97_lite.htm)
+
+Projects:
+
+* fix it!
+* js emulator
 
 State:
 
 * ZX81: dead, but very cute
 
-### ZX Spectrum (1982) [more](/zx82.html)
+### ZX Spectrum (1982) {#zx-spectrum}
 
 Specs: Z80A CPU 3.5MHz, 16/48/128kB, custom VPU
 
 * [History](http://www.theregister.co.uk/2012/04/23/retro_week_sinclair_zx_spectrum_at_30/)
 * [ZX 81/Spectrum specs](http://problemkaputt.de/zxdocs.htm)
+* [Mastering Machine Code on Your ZX Spectrum](http://www.worldofspectrum.org/infoseekid.cgi?id=2000237)
+* [ROM collection](https://web.archive.org/web/2016/http://www.shadowmagic.org.uk/spectrum/roms.html)
+* [Hardware info (animatez)](https://web.archive.org/web/2016/http://wordpress.animatez.co.uk/computers/zx-spectrum/hardware/)
+* [Hardware info (48K reference)](http://www.worldofspectrum.org/faq/reference/48kreference.htm#Hardware)
+
+Projects:
+
+* js emulator
+  * sort of working (some games are playable)
+* fix my 48k
+  * composite video out conversion
+  * keyboard membrane replacement
+* play with the +2
+  * divmmc ordered :)
 
 State:
 
 * ZX Spectrum +2: works fine
 * ZX Spectrum 48k: bad RF, mostly broken keyboard
 
-### Commodore 64 (1982)
+### Commodore 64 (1982) {#c64}
 
 Specs: MOS 6510 CPU 0.985MHz, 64kB RAM, VIC-II VPU, SID sound chip
 
@@ -64,45 +93,64 @@ Specs: MOS 6510 CPU 0.985MHz, 64kB RAM, VIC-II VPU, SID sound chip
 
 State:
 
-* Commodore 64 - working fine, brownish, could use some http://www.retr0bright.com/
+* Commodore 64 - working fine, brownish, could use some [Retr0bright](http://www.retr0bright.com/)
 * OC-118 - a 1541 floppy clone, works fine, bit rusty
 * 1530 Datasette - broken record button
 
-### Radio Shack TRS-80 Color Computer 2 (1983) [more](/trs80cc.html)
+### Radio Shack TRS-80 Color Computer 2 (1983) {#coco2}
 
 Specs: Motorola 6809E CPU 0.895MHz, 16/64kB RAM, Motorola 6847 VPU
 
 * [History](http://en.wikipedia.org/wiki/TRS-80_Color_Computer#Origin_and_history)
 * [A lot more about the coco](http://www.cocopedia.com/wiki/index.php/Tandy%27s_Little_Wonder)
 * [Fan page](https://web.archive.org/web/2016/http://tandycoco.com/)
+* [Software/Documentation archive](http://www.colorcomputerarchive.com/)
+* [Programming](https://web.archive.org/web/2016/https://sites.google.com/a/aaronwolfe.com/cococoding/home//)
+
+Projects:
+
+* [DriveWire How To](https://web.archive.org/web/2016/http://www.frontiernet.net/~mmarlette/Cloud-9/Software/DriveWire3.html)
+  * 4 pin din plug (ordered)
+  * serial to usb converter
+  * build cartridge [Cartridge PCB](http://www.nf6x.net/2013/10/cocoeprompak/)
+* [Upgrade info](http://www.amibay.com/showthread.php?7423-TRS-80-Color-Computer-2-Upgrades)
+* [Composite video out](https://sites.google.com/site/thezippsterzone/coco2-composite-board-2)
 
 State:
 
 * CoCo2 26-3134A: works fine, waiting for upgrades
 
-### Atari 600XL (1983)
+### Atari 600XL (1983) {#atari-600xl}
 
 Specs: MOS 6502B CPU 1.77MHz, 16kB RAM, ANTIC+GTIA VPU, POKEY sound
 
 * [History](http://www.gamasutra.com/view/feature/132144/a_history_of_gaming_platforms_.php)
-* [Commnuity](http://atariage.com)
+* [Community](http://atariage.com)
 * [Atari on archive.org](https://archive.org/details/softwarelibrary_atari)
 
-### Amtrad CPC 464 (1984)
+### Amstrad CPC 464 (1984) {#cpc464}
 
 Specs: Z80A CPU 4MHz, 54kB RAM, Motorola 6845 VPU, AY-3-8912 sound chip
 
 * [History](https://web.archive.org/web/2016/http://www.theregister.co.uk/Print/2014/02/12/archaeologic_amstrad_cpc_464/)
 * [The CPC Wiki](http://www.cpcwiki.eu/index.php/Main_Page)
 
-### Videoton TVC (1986) [more](/tvc.html)
+### Videoton TVC (1986) {#tvc}
 
 Specs: Z80A CPU 3.125MHz, 32/64/128kB RAM, Motorola 6845 VPU
 
-* [My javascript emulator](http://github.com/teki/jstvc)
-* [Hungraian community](http://tvc.homeserver.hu/)
+* [rtvc, my TVC emulator](https://teki.one/rtvc/): runs in the browser ([source](https://github.com/teki/rtvc))
+* [My older javascript emulator](http://github.com/teki/jstvc)
+* [Hungarian community](http://tvc.homeserver.hu/)
 
 State:
 
 * TVC 64k: ?
 * TVC 64k: ?
+
+## Other {#other}
+
+### CP/M
+
+* [Build a CP/M computer](https://web.archive.org/web/2016/http://searle.hostei.com/grant/cpm/index.html)
+* [BBC Basic for CP/M](http://www.bbcbasic.co.uk/bbcbasic/z80basic.html)

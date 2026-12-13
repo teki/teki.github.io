@@ -10,6 +10,3 @@ Hi, I'm teki. This is where I keep notes on old computers, retro gaming and elec
 - **[DIY projects](diy.html)**: floppy and cartridge emulators, cables and other hardware notes.
 - **[rtvc](https://teki.one/rtvc/)**: my Videoton TV Computer emulator, running in your browser.
 
-## Updates
-
-- **December 2026**: the site is rebuilt with a new, simpler layout; the machine pages are folded into Retro computing.

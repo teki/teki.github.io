@@ -14,7 +14,7 @@ content:
     label: Home
     type: file
     path: index.md
-    fields: &page_fields
+    fields:
       - name: title
         type: string
       - name: body
@@ -27,19 +27,40 @@ content:
     label: Retro computing
     type: file
     path: vintage_computers.md
-    fields: *page_fields
+    fields:
+      - name: title
+        type: string
+      - name: body
+        label: Content
+        type: code
+        options:
+          format: markdown
 
   - name: retro_gaming
     label: Retro gaming
     type: file
     path: retro_gaming.md
-    fields: *page_fields
+    fields:
+      - name: title
+        type: string
+      - name: body
+        label: Content
+        type: code
+        options:
+          format: markdown
 
   - name: diy
     label: DIY projects
     type: file
     path: diy.md
-    fields: *page_fields
+    fields:
+      - name: title
+        type: string
+      - name: body
+        label: Content
+        type: code
+        options:
+          format: markdown
 
   - name: posts
     label: Posts
@@ -50,10 +71,6 @@ content:
       fields: [title, date]
       default: { sort: date, order: desc }
     fields:
-      - name: layout
-        type: string
-        default: post
-        hidden: true
       - name: title
         type: string
         required: true

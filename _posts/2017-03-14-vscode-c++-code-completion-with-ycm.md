@@ -16,7 +16,7 @@ python build.py --clang-completer
 
 ## Visual Studio Code config sample
 
-The extension: [https://marketplace.visualstudio.com/items?itemName=RichardHe.you-complete-me]()
+The extension: <https://marketplace.visualstudio.com/items?itemName=RichardHe.you-complete-me>
 
 Minimal config:
 ```

@@ -6,7 +6,7 @@ title: Retro gaming
 ## Good Games
 
 Good source of games to try: [The Video Game Critic](http://videogamecritic.com/).
-It is possible to order them by rating, like: [Colecovision](http://videogamecritic.com/coleco_g.htm)
+It is possible to order them by rating, like: [Colecovision](https://web.archive.org/web/2016/http://videogamecritic.com/coleco_g.htm)
 
 Most game's manual can be found on archive.org.
 

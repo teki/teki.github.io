@@ -14,16 +14,22 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
-      - name: Check links in Markdown
+      - uses: ruby/setup-ruby@v1
+        with:
+          bundler-cache: true
+      - name: Build site
+        run: bundle exec jekyll build
+      - name: Check links in the built site
         uses: lycheeverse/lychee-action@v2
         with:
           args: >-
             --no-progress
             --max-retries 2
-            --timeout 20
+            --timeout 30
             --accept '100..=103,200..=299,403,429'
-            --exclude-path vendor
+            --root-dir ${{ github.workspace }}/_site
+            --exclude-path _site/feed.xml
             --format markdown
-            './**/*.md'
+            _site
           fail: true
           jobSummary: true

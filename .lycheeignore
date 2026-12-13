@@ -1,0 +1,2 @@
+# Hungarian TVC community site: online, but its HTTPS certificate is not trusted
+^https?://tvc\.homeserver\.hu

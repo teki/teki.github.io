@@ -1,15 +1,5 @@
 ---
-layout: page
+layout: redirect
+redirect_to: /vintage_computers.html#tvc
+sitemap: false
 ---
-
-Videoton TV Computer
---------------------
-
-Info
-----
-
-
-Projects
----------
-
-* js emulator

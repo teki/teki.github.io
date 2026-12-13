@@ -74,7 +74,7 @@ Specs: Motorola 6809E CPU 0.895MHz, 16/64kB RAM, Motorola 6847 VPU
 
 * [History](http://en.wikipedia.org/wiki/TRS-80_Color_Computer#Origin_and_history)
 * [A lot more about the coco](http://www.cocopedia.com/wiki/index.php/Tandy%27s_Little_Wonder)
-* [Fan page](http://tandycoco.com/)
+* [Fan page](https://web.archive.org/web/2016/http://tandycoco.com/)
 
 State:
 
@@ -92,7 +92,7 @@ Specs: MOS 6502B CPU 1.77MHz, 16kB RAM, ANTIC+GTIA VPU, POKEY sound
 
 Specs: Z80A CPU 4MHz, 54kB RAM, Motorola 6845 VPU, AY-3-8912 sound chip
 
-* [History](http://www.theregister.co.uk/Print/2014/02/12/archaeologic_amstrad_cpc_464/)
+* [History](https://web.archive.org/web/2016/http://www.theregister.co.uk/Print/2014/02/12/archaeologic_amstrad_cpc_464/)
 * [The CPC Wiki](http://www.cpcwiki.eu/index.php/Main_Page)
 
 ### Videoton TVC (1986) [more](/tvc.html)

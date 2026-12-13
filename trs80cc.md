@@ -8,12 +8,12 @@ TRS-80 Color Computer 2
 Info
 ----
 * [Software/Documentation archive](http://www.colorcomputerarchive.com/)
-* [Programming](https://sites.google.com/a/aaronwolfe.com/cococoding/home//)
+* [Programming](https://web.archive.org/web/2016/https://sites.google.com/a/aaronwolfe.com/cococoding/home//)
 
 Projects
 --------
 
-* [DriveWire How To](http://www.frontiernet.net/~mmarlette/Cloud-9/Software/DriveWire3.html)
+* [DriveWire How To](https://web.archive.org/web/2016/http://www.frontiernet.net/~mmarlette/Cloud-9/Software/DriveWire3.html)
   * 4 pin din plug (ordered)
   * serial to usb converter
   * build cartridge [Cartridge PCB](http://www.nf6x.net/2013/10/cocoeprompak/)

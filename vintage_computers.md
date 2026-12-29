@@ -64,7 +64,7 @@ Specs: Z80A CPU 3.5MHz, 16/48/128kB, custom VPU
 
 * [History](http://www.theregister.co.uk/2012/04/23/retro_week_sinclair_zx_spectrum_at_30/)
 * [ZX 81/Spectrum specs](http://problemkaputt.de/zxdocs.htm)
-* [Mastering Machine Code on Your ZX Spectrum](http://www.worldofspectrum.org/infoseekid.cgi?id=2000237)
+* [Mastering Machine Code on Your ZX Spectrum](https://web.archive.org/web/2016/http://www.worldofspectrum.org/infoseekid.cgi?id=2000237)
 * [ROM collection](https://web.archive.org/web/2016/http://www.shadowmagic.org.uk/spectrum/roms.html)
 * [Hardware info (animatez)](https://web.archive.org/web/2016/http://wordpress.animatez.co.uk/computers/zx-spectrum/hardware/)
 * [Hardware info (48K reference)](http://www.worldofspectrum.org/faq/reference/48kreference.htm#Hardware)
